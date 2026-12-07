@@ -64,7 +64,7 @@ workflows:
         - 'actions/deploy-pages@v4.0.5'
         - 'actions/upload-pages-artifact@v5.0.0'
     '.github/workflows/push-email-notify.yml':
-        - 'hyperpolymath/smtp-notify-action@v0.1.0'
+        - 'hyperpolymath/smtp-notify-action@v0.5.1'
     '.github/workflows/scorecard.yml':
         - 'metadatastician/standards@c06041366c74df0662e82b2ea356b48959b8ed26'
     '.github/workflows/secret-scanner.yml':
@@ -275,9 +275,9 @@ dependencies:
         commit: 'sha1-6dde9fbb5aa3524c8fa740204b50405ec4e21c8c'
         owner_id: 6759885
         repo_id: 1275650185
-    'hyperpolymath/smtp-notify-action@v0.1.0':
-        ref: 'v0.1.0'
-        commit: 'sha1-1b3b752d39a4fe4c0f28f10905e4608789d3e050'
+    'hyperpolymath/smtp-notify-action@v0.5.1':
+        ref: 'v0.5.1'
+        commit: 'sha1-e384daf6167a7a7567642d6a62060106244d2413'
         owner_id: 6759885
         repo_id: 1352485172
     'ludeeus/action-shellcheck@2.0.0':
